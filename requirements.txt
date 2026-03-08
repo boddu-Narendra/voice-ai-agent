@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+redis
+openai
+openai-whisper
+pydub
+langdetect
+gtts
+playsound
+python-dotenv
